@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background: #111;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.glow-corner {
+  position: fixed;
+  top: -190px;
+  right: -190px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(
+    circle,
+    rgba(4,134,241,0.8) 0%,
+    rgba(4,134,241,0.3) 40%,
+    rgba(4,134,241,0) 70%
+  );
+  filter: blur(40px);
+  pointer-events: none;
+}
